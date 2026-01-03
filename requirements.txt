@@ -1,0 +1,26 @@
+# Core data processing
+uproot==5.1.2
+awkward==2.5.1
+numpy==1.24.3
+pandas==2.0.3
+
+# Visualization
+matplotlib==3.7.2
+seaborn==0.12.2
+plotly==5.17.0
+
+# Scientific computing
+scipy==1.11.2
+
+# Machine Learning
+scikit-learn==1.3.0
+xgboost==2.0.0
+shap==0.43.0
+
+# Jupyter
+jupyter==1.0.0
+ipykernel==6.25.0
+ipywidgets==8.1.0
+
+# Utilities
+tqdm==4.66.1
